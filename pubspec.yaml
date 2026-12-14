@@ -1,0 +1,10 @@
+name: meu_gerenciador_financeiro
+description: Gerenciador financeiro de terminal desenvolvido em Dart.
+version: 1.0.0
+publish_to: none
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dev_dependencies:
+  lints: ^5.1.1
+  test: ^1.25.8
